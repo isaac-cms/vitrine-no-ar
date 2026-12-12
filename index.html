@@ -3,17 +3,95 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Vitrine no ar 2</title>
+  <title>Vitrine no ar | Achados que cabem no bolso</title>
+  <meta name="description" content="Achados que cabem no bolso. Entrega para todo o Brasil.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>Vitrine no ar</h1>
-  <p> Achados que cabem no bolso. Entrega para todo o Brasil! 🚚</p>
-  <p id="aviso">Carregando produtos...</p>
-  <div id="lista"></div>
+  <div class="topbar">Frete grátis em compras acima de R$ 199 · Entrega para todo o Brasil 🚚</div>
 
-  <footer>Feito por Isaac Cardoso na Programa AI</footer>
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#" class="logo">vitrine<span>.</span></a>
+      <nav class="nav" aria-label="Principal">
+        <a href="#produtos">Novidades</a>
+        <a href="#produtos">Produtos</a>
+        <a href="#beneficios">Vantagens</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <button class="cart" id="carrinho" type="button" aria-label="Carrinho">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.7 13.4a2 2 0 0 0 2 1.6h9.7a2 2 0 0 0 2-1.6L23 6H6"/></svg>
+        <span class="cart__count" id="contador">0</span>
+      </button>
+    </div>
+  </header>
 
+  <main>
+    <section class="hero">
+      <div class="container hero__inner">
+        <p class="eyebrow">Nova coleção</p>
+        <h1>Achados que cabem no bolso.</h1>
+        <p class="hero__text">Produtos escolhidos a dedo para quem programa, cria e gosta de bons detalhes. Qualidade de grande loja, preço justo.</p>
+        <a class="btn btn--light" href="#produtos">Ver produtos</a>
+      </div>
+    </section>
+
+    <section class="container section" id="produtos">
+      <div class="section__head">
+        <h2>Mais vendidos</h2>
+        <p>Os queridinhos da nossa vitrine</p>
+      </div>
+      <p id="aviso" class="aviso">Carregando produtos...</p>
+      <div id="lista"></div>
+    </section>
+
+    <section class="benefits" id="beneficios">
+      <div class="container benefits__grid">
+        <div class="benefit"><span>🚚</span><h3>Envio para todo o Brasil</h3><p>Entrega rápida e rastreável.</p></div>
+        <div class="benefit"><span>🔒</span><h3>Compra segura</h3><p>Seus dados protegidos.</p></div>
+        <div class="benefit"><span>↩️</span><h3>Troca grátis</h3><p>7 dias para mudar de ideia.</p></div>
+        <div class="benefit"><span>💳</span><h3>Até 6x sem juros</h3><p>No cartão de crédito.</p></div>
+      </div>
+    </section>
+
+    <section class="container section" id="contato">
+      <div class="news">
+        <div>
+          <h2>Ganhe 10% na primeira compra</h2>
+          <p>Cadastre seu e-mail e receba novidades e ofertas exclusivas.</p>
+        </div>
+        <form class="news__form" id="formulario">
+          <input type="email" id="email" placeholder="Seu melhor e-mail" required aria-label="E-mail">
+          <button class="btn" type="submit">Quero o desconto</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div>
+        <a href="#" class="logo logo--light">vitrine<span>.</span></a>
+        <p>Achados que cabem no bolso.</p>
+      </div>
+      <div>
+        <h4>Loja</h4>
+        <a href="#produtos">Produtos</a>
+        <a href="#beneficios">Vantagens</a>
+      </div>
+      <div>
+        <h4>Ajuda</h4>
+        <a href="#contato">Contato</a>
+        <a href="#contato">Trocas e devoluções</a>
+      </div>
+    </div>
+    <div class="footer__bottom">Feito por Isaac Cardoso na Programa AI</div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
   <script src="script.js"></script>
 </body>
 </html>
