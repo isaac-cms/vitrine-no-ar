@@ -20,6 +20,12 @@ body {
   width: 200px;
 }
 
+footer {
+  margin-top: 32px;
+  text-align: center;
+  font-size: 12px;
+}
+
 .cartao img {
   width: 100%;
   height: 160px;
