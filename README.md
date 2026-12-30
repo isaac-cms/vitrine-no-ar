@@ -17,6 +17,7 @@ Loja de demonstração feita com **HTML, CSS e JavaScript puro**, que busca os p
 .
 ├── api/
 │   └── produtos.js   # rota GET /api/produtos
+├── imagens/          # ilustrações dos produtos
 ├── index.html
 ├── script.js
 └── style.css
@@ -26,4 +27,4 @@ Loja de demonstração feita com **HTML, CSS e JavaScript puro**, que busca os p
 A rota usa o formato de funções da [Vercel](https://vercel.com/docs/functions). Com a CLI da Vercel instalada, rode `vercel dev` na pasta do projeto. Se o `index.html` for aberto direto no navegador, a página aparece, mas os produtos não carregam.
 
 ## Observação
-É um projeto de estudo: produtos, avaliações, ofertas e condições de entrega são fictícios. O carrinho e o formulário não enviam nem guardam dados.
+É um projeto de estudo: produtos, preços, ofertas e condições de entrega são fictícios, e a página avisa isso no topo. O carrinho e o formulário não enviam nem guardam dados.

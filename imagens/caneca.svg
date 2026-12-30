@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="Caneca branca com o símbolo de código">
+  <defs>
+    <linearGradient id="corpo" x1="0" x2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".62" stop-color="#f1f3f7"/><stop offset="1" stop-color="#c9d0dc"/></linearGradient>
+    <linearGradient id="cafe" x1="0" x2="1"><stop offset="0" stop-color="#6b3f2a"/><stop offset="1" stop-color="#3c2116"/></linearGradient>
+    <linearGradient id="alca" x1="0" x2="1"><stop offset="0" stop-color="#dfe4ec"/><stop offset="1" stop-color="#aeb7c6"/></linearGradient>
+    <clipPath id="recorte"><path d="M205 250v300c0 62 40 100 100 100h150c60 0 100-38 100-100V250z"/></clipPath>
+  </defs>
+  <rect width="800" height="800" fill="#f9c9cf"/>
+  <rect y="590" width="800" height="210" fill="#f0a9b3"/>
+  <ellipse cx="415" cy="655" rx="235" ry="26" fill="#d98996"/>
+  <path d="M548 322h48c62 0 104 42 104 102s-42 104-104 104h-52v-46h50c36 0 58-24 58-57s-22-57-58-57h-46z" fill="url(#alca)"/>
+  <path d="M205 250v300c0 62 40 100 100 100h150c60 0 100-38 100-100V250z" fill="url(#corpo)"/>
+  <g clip-path="url(#recorte)"><path d="M232 280h18v320c-12-14-18-30-18-52z" fill="#fff"/></g>
+  <ellipse cx="380" cy="250" rx="175" ry="42" fill="#e3e7ee"/>
+  <ellipse cx="380" cy="254" rx="156" ry="32" fill="url(#cafe)"/>
+  <path d="M262 246c30-16 78-22 118-22" fill="none" stroke="#8d5a40" stroke-width="6" stroke-linecap="round"/>
+  <g fill="none" stroke="#e11d48" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"><path d="M322 398l-52 52 52 52M438 398l52 52-52 52"/><path d="M402 378l-44 144" stroke="#0f172a"/></g>
+  <g fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round" opacity=".85"><path d="M322 190c-22-30 22-48 0-82"/><path d="M382 176c-22-32 22-52 0-90"/><path d="M442 190c-22-30 22-48 0-82"/></g>
+</svg>

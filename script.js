@@ -35,7 +35,6 @@ function mostrarProdutos(produtos) {
       '</div>' +
       '<div class="cartao__info">' +
         '<h3>' + escapar(produto.title) + '</h3>' +
-        '<div class="cartao__estrelas">★★★★★ <small>(4,9)</small></div>' +
         '<p class="cartao__preco">' + formatarPreco(produto.price) + '</p>' +
         '<p class="cartao__parcela">ou 3x de ' + formatarPreco(produto.price / 3) + ' sem juros</p>' +
       '</div>' +
