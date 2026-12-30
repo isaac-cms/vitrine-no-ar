@@ -2,6 +2,8 @@
 
 Loja de demonstração feita com **HTML, CSS e JavaScript puro**, que busca os produtos em uma **API própria**.
 
+🔗 **Site:** https://vitrine-no-ar-omega.vercel.app
+
 ## O que tem
 - API em `api/produtos.js`, que devolve a lista de produtos em JSON
 - Página que consome a API com `fetch`, com aviso de carregamento e mensagem de erro
